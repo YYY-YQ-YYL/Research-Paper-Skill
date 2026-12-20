@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research-Paper-Skill"
+  short_description: "Review research papers from first draft to submission"
+  default_prompt: "Use $research-paper-skill to trace each claim to its evidence, revise my manuscript and flag remaining submission risks. Ask before editing figures."
