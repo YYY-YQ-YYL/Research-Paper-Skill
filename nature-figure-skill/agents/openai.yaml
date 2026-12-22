@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研绘图"
+  short_description: "按论文证据绘制总览图、模块机制图和数据图，统一配色并核对图文一致性"
+  default_prompt: "请用 $nature-figure-skill 阅读稿件和数据，按目标版心绘制并核对科研插图。"
